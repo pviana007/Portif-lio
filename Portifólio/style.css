@@ -1,0 +1,166 @@
+body{
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.container{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+}
+
+#header{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 28px;
+    line-height: 100%;
+    text-decoration: underline;
+    color:#F26F03;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#menu{
+    text-align: right;
+    margin-top: 49px;
+}
+
+#menu ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li{
+    display: inline-block;
+    margin-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #F26F03;
+}
+
+#botaoapres{
+    background: #F26F03;
+    border-radius: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-weight: 24px;
+    text-align: center;
+    color:black;
+    padding: 10px;
+}
+
+.apresentação{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 32px;
+    color: #575455;
+}
+
+#cabeçalho h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 45px;
+    color: black;
+}
+
+#imagemprincipal{
+    margin-left: 42px;
+}
+
+#imagemprincipal img{
+    width: 100%;
+}
+
+.logo{
+    text-align: center;
+}
+
+#cliente{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.cabeçalhoCliente{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: 600px;
+    font-size: 16px;
+    line-height: 24px;
+    color: #070f18;
+}
+
+h2.red{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 24px;
+    color: #F26F03;
+}
+
+h1.black{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 54px;
+    color: black;
+}
+
+.textoCentral{
+    text-align: center;
+}
+
+.serviços.textoCentral h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: #070f18;
+}
+
+#contImagem img{
+    width: 100%;
+}
+
+#infoContato{
+    margin-left: 75px;
+    text-align: left;
+}
+
+#contatos{
+    margin-top: 100px;
+}
+
+#infoContato input{
+    background: #f5f6fb;
+    border-radius: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 24px;
+    color: #575455;
+    border: 0;
+    width: 70%;
+    padding: 15px 30px;
+}
+
+#tituloPortifolio{
+    margin-top: 150px;
+}
+
+.ImagemPortifolio{
+    padding: 20px;
+}
